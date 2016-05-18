@@ -1,18 +1,20 @@
 # 開発タスクまとめ
 
+## 優先Task
+* Subscriptionテーブルにactiveフラグを追加し、購読停止できるように
+* 電源OFFからONにした時にリストが表示されない不具合対応
+
 ## IndustryNews(android)
-* 業種選択画面にて、業種名が変更されていたらupdateするように改修しておく
+* 電源OFFからONにした時にリストが表示されない不具合対応
 * Click順ソートに切り替える機能
 * Reloadタイミングの制御（同じ内容なら極力APIを叩きたくない）
 * 新着ソート時のPaging（できれば自動に）
-* Stockリストの削除を分かりやすくする
 
 ## ifinance-common
-* Click順ソート
+* Subscriptionにactiveフラグを追加
 
 ## ifinance-api
-* Click順ソート
 * アプリケーションサーバーを別途立てる
 
 ## ifinance-batch
-* rss1.0や他のパーサー実装を追加
+* Subscriptionにactiveフラグを追加
