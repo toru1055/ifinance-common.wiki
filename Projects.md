@@ -1,7 +1,6 @@
 # 開発タスクまとめ
 
 ## 優先Task
-* (App) Titleの文字サイズ小さく、Title/Description文字数制限
 * Subscriptionテーブルにactiveフラグを追加し、購読停止できるように
 * (App) 電源OFFからONにした時にリストが表示されない不具合対応
 * (Admin) 業種IDでSubscription検索 AND subscription list で業種IDも表示
