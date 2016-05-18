@@ -1,8 +1,9 @@
 # 開発タスクまとめ
 
 ## 優先Task
+* (App) タイトルの文字サイズ小さく、Description文字数制限
 * Subscriptionテーブルにactiveフラグを追加し、購読停止できるように
-* 電源OFFからONにした時にリストが表示されない不具合対応
+* (App) 電源OFFからONにした時にリストが表示されない不具合対応
 
 ## IndustryNews(android)
 * 電源OFFからONにした時にリストが表示されない不具合対応
