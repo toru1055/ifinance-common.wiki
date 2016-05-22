@@ -1,9 +1,8 @@
 # 開発タスクまとめ
 
 ## 優先Task
-* Subscriptionテーブルにactiveフラグを追加し、購読停止できるように
-* (App) 電源OFFからONにした時にリストが表示されない不具合対応
-* (Admin) 業種IDでSubscription検索 AND subscription list で業種IDも表示
+* (App) Push通知で朝昼晩のニュースを通知（購読業種の最新ニュース）
+* (Admin) 業種IDでSubscription検索
 * (Admin) subscription|industry removeを簡単に。
 
 ## IndustryNews(android)
